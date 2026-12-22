@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a56274f7-5e4d-4fc3-b881-59e06a48820e">
+  <name>омОбменДаннымиАСУВыгрузка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ом обмен данными АСУВыгрузка</value>
+  </synonym>
+  <comment>Модуль обмена данными с базами АСУ</comment>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

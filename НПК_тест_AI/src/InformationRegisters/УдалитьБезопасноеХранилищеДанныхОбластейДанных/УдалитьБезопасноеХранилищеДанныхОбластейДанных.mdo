@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3be60b43-484d-4691-ae4e-a4403f4eaa6b">
+  <producedTypes>
+    <selectionType typeId="44291bf5-9d59-453e-8cd7-640ef9f1c771" valueTypeId="2e1d53b0-14ed-4b15-b9fb-db3f30e973d9"/>
+    <listType typeId="04aa64e0-a5b5-4e09-b022-858da6a3eb14" valueTypeId="89a93227-ac70-4a10-877e-fdf814e8004f"/>
+    <managerType typeId="6d69a636-8e20-4f10-9c7f-95d1fe52c2c2" valueTypeId="efc09900-e506-4e80-84a6-080eb93a8b52"/>
+    <recordSetType typeId="2040df73-3cdc-43c7-83b0-ff24de7aef97" valueTypeId="f1f9dd69-8ed5-4ae1-bf87-2623727cbbb8"/>
+    <recordKeyType typeId="6d27da3e-f7e3-4eac-89d3-2760d632cf83" valueTypeId="7fb64ce5-a413-4278-a5c7-8c8634e0a8af"/>
+    <recordType typeId="c9842aad-2796-452c-a691-dabfb7ce94e8" valueTypeId="156bf183-e390-4798-b850-24206a907714"/>
+    <recordManagerType typeId="3fdb675f-1daa-4ee2-b643-b94e171da897" valueTypeId="e74ce3f1-5869-4e63-b48a-83b1dc0e28c5"/>
+  </producedTypes>
+  <name>УдалитьБезопасноеХранилищеДанныхОбластейДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>(Не используется) Безопасное хранилище данных областей данных</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="edc2e7b3-65ee-429d-83bb-5859d6410930">
+    <name>Данные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="c658b2a9-00b3-4df5-813a-25c7bfbdc434">
+    <name>Владелец</name>
+    <synonym>
+      <key>ru</key>
+      <value>Владелец</value>
+    </synonym>
+    <comment>АПК:1329, АПК:1330 Универсальный составной тип, т.к. возможна работа с произвольным, заранее неизвестным составом типов.</comment>
+    <type>
+      <types>String</types>
+      <types>ExchangePlanRef</types>
+      <types>CatalogRef</types>
+      <stringQualifiers>
+        <length>128</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c6832bb-071b-465d-b4e3-49ac3661134f">
+  <producedTypes>
+    <containerType typeId="d9e33217-e796-483a-a2b7-e996735c2284" valueTypeId="5b8de3a1-8b1c-4d97-a7d7-464ab9af1813"/>
+  </producedTypes>
+  <name>НомерУпаковкиBase64</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номер упаковки base64</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>21</length>
+    </stringQualifiers>
+  </type>
+</mdclass:DefinedType>

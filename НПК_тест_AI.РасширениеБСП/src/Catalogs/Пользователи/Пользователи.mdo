@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d70fce74-5adb-49b8-a648-34eadf7067cf" extendedConfigurationObject="6bda3074-d5a2-4f0f-ae90-83ee116d0630">
+  <producedTypes>
+    <objectType typeId="8cec0975-7c6b-45c6-8fc7-32b89728be08" valueTypeId="3ed7ef12-834a-4690-829e-ea4eb37184a8"/>
+    <refType typeId="1f7477ea-77c5-42be-ad84-59b716fb79f3" valueTypeId="1c9eddcd-147f-4c65-8c8d-350d23f19278"/>
+    <selectionType typeId="05dda93d-6d93-4d74-9c2a-888486398d9c" valueTypeId="8d355c9d-8742-4e8f-8108-b3a82ed25d2f"/>
+    <listType typeId="680c4ce8-5523-4c78-afc0-6556ace390fe" valueTypeId="22524e58-5090-4169-89d9-2a2491d7c62a"/>
+    <managerType typeId="11e18a23-4b3a-45f5-adaa-4308b063b59e" valueTypeId="640fbf3d-f7cf-4b84-a4ef-88070a50e47e"/>
+  </producedTypes>
+  <name>Пользователи</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <descriptionLength>Checked</descriptionLength>
+  </extension>
+  <descriptionLength>100</descriptionLength>
+  <attributes uuid="d3cfca97-a25b-43b0-992b-ad508fa9e8e2" extendedConfigurationObject="ae6d0e12-8857-476c-b4b2-f03295cbed3e">
+    <name>Недействителен</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="6b3a8424-49bb-4a0a-95f5-11726262473d" extendedConfigurationObject="cc8e3172-491d-45d8-a7eb-fc6c400845cb">
+    <name>Подразделение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.Подразделение</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="88ce8e04-d504-4241-bb99-6f144db885f7" extendedConfigurationObject="7ee1e0d0-9735-45da-bd24-c0dbabfd5b1e">
+    <name>Комментарий</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers/>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="4c0b2535-6550-45c6-93b7-456ee7c262f9" extendedConfigurationObject="58d2c881-0a69-4c8b-9937-2dca6b8d055a">
+    <name>ФизическоеЛицо</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.ФизическоеЛицо</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="6fb2bb1f-c0d4-4519-ad19-7902a12dfbec" extendedConfigurationObject="68f559f6-204b-450f-b15e-1a6695430c50">
+    <name>ФИОДляБейджа</name>
+    <synonym>
+      <key>ru</key>
+      <value>ФИО для печати на бейдже</value>
+    </synonym>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>99</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="85319057-d80b-4af3-986f-37dd8a094494" extendedConfigurationObject="98b0aade-24c4-4970-b9d4-99885efdf059">
+    <name>ДолжностьДляБейджа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность для печати на бейдже</value>
+    </synonym>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>99</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="ea9deb0c-c6ac-4841-bc83-b2b35b2a2024" extendedConfigurationObject="319abf9a-c8a0-4fa2-a3a3-03143ec20a6f">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <templates uuid="b3009429-41c7-4d7b-813f-ffdaf4b1c7f8">
+    <name>МакетБейджаСотрудникаQR</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет бейджа сотрудника QR</value>
+    </synonym>
+  </templates>
+</mdclass:Catalog>

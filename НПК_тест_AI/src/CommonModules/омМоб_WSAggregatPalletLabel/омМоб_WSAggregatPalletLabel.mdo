@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0581a8e2-bb32-43ae-9744-325d059cbe8e">
+  <name>омМоб_WSAggregatPalletLabel</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ом моб WSAggregat pallet label</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

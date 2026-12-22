@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="15eacebc-70f3-416c-a208-068c839f047d">
+  <producedTypes>
+    <selectionType typeId="a6cb3a89-f621-416f-b33b-5c5d16b97ab3" valueTypeId="b0bb4cee-297a-4a66-aa3d-29f79e12bad2"/>
+    <listType typeId="0b8ce6d4-e64b-4c74-8a5f-09f12c953243" valueTypeId="fd764614-3507-401d-ba98-e3a48e2543ac"/>
+    <managerType typeId="b476c96c-7b74-4d8d-b5f2-2c3c20c661cb" valueTypeId="2d3e0fd9-4043-43b2-9392-0db6eb57d8de"/>
+    <recordSetType typeId="b9e2a76c-dbbd-43d0-84a5-4cea0abe8560" valueTypeId="a09a23b7-aede-447b-907a-cc2f1b72ee33"/>
+    <recordKeyType typeId="29656a4d-755c-4a65-adf2-61405f1ecb6d" valueTypeId="92b35f28-7bee-407b-8973-fed87e19dfc9"/>
+    <recordType typeId="3fe3803d-4f38-437e-889f-cb5e55f32416" valueTypeId="488cf2f6-5b12-4470-85f5-b881db5af82f"/>
+    <recordManagerType typeId="96cd9217-2adb-4eeb-b03f-840b015ed180" valueTypeId="fa4cc447-b56f-4151-983a-5ca8a1b56c59"/>
+  </producedTypes>
+  <name>Расш1_РегистрСведений1</name>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="61557c21-511e-4203-81df-63e097545650">
+    <name>Измерение1</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

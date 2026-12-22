@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="357aef2c-c8a6-45a3-ad93-14a1db52b7a3">
+  <name>РасширениеБСП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расширение БСП</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <defaultLanguage>Checked</defaultLanguage>
+    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+    <defaultRoles>Extended</defaultRoles>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="988c9412-febf-4b1a-b889-40d7d4158246"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="fb284333-eb7e-4ce2-b9ef-107dc359d105"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="e81386e1-585c-4b5b-9481-3f1da2e762d4"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="101f97b4-004c-4956-875e-40d8e90bce39"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="f6877eaf-6d44-49bd-8f86-705b953ae761"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="76caa681-2dbd-47eb-af80-bf7976e6d5a4"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="044a94b9-3b79-4cb5-9e84-86babe4d38dc"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>Расш1_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>Customization</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.Расш1_ОсновнаяРоль</defaultRoles>
+  <vendor>ООО &quot;ИТС Системс&quot;</vendor>
+  <version>2026.04.16.001</version>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <interfaceCompatibilityMode>TaxiEnableVersion8_2</interfaceCompatibilityMode>
+  <languages uuid="120fa1bf-c3e3-405f-8861-a6a15f2173af" extendedConfigurationObject="7764eeb7-2543-4fe0-a826-8cd0655c5d76">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <styleItems>StyleItem.ПоясняющийТекст</styleItems>
+  <commonPictures>CommonPicture.Отчеты</commonPictures>
+  <commonPictures>CommonPicture.ПиктограммыЭлементов</commonPictures>
+  <roles>Role.Расш1_ОсновнаяРоль</roles>
+  <definedTypes>DefinedType.Подразделение</definedTypes>
+  <definedTypes>DefinedType.ФизическоеЛицо</definedTypes>
+  <catalogs>Catalog.Пользователи</catalogs>
+  <informationRegisters>InformationRegister.Расш1_РегистрСведений1</informationRegisters>
+</mdclass:Configuration>

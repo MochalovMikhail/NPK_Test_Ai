@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34d14f6f-403d-4709-9ad6-d822921baf64">
+  <producedTypes>
+    <objectType typeId="f5477bde-76c1-40d9-8917-9b0a686a1189" valueTypeId="b88103fa-425b-4ed9-8e35-4119a66f16ee"/>
+    <managerType typeId="b4180244-5e14-49ca-9158-cbbc37a79662" valueTypeId="de28498a-1100-4918-96a8-622a2793a86e"/>
+  </producedTypes>
+  <name>СоответствиеПриходаИРазмещения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Соответствие прихода и размещения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.СоответствиеПриходаИРазмещения.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="3e55077a-828a-4769-b952-dcee12b97da8">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
